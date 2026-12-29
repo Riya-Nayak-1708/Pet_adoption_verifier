@@ -346,7 +346,6 @@ class ANN:
 
 
 # 6. GENERATE ANN FEATURES
-# ==========================================
 
 def generate_features(
     records,
@@ -435,9 +434,9 @@ def evaluate(model, data):
     return correct, accuracy, confusion_matrix
 
 
-# ==========================================
+
 # 8. MAIN PROGRAM
-# ==========================================
+
 
 def main():
 
